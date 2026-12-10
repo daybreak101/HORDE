@@ -60,7 +60,7 @@ public class Sounds {
 	private static float masterVolume;
 	private static boolean resetting = false;
 	private static ConcurrentHashMap<String, CopyOnWriteArrayList<Clip>> clipPools = new ConcurrentHashMap<>();
-	private static ExecutorService threadPool = Executors.newFixedThreadPool(2000);
+	private static ExecutorService threadPool = Executors.newFixedThreadPool(16);
 	private static CopyOnWriteArrayList<ClipWrapper> playingClips = new CopyOnWriteArrayList<>();
 	private static ConcurrentHashMap<ClipWrapper, Long> pausedPositions = new ConcurrentHashMap<>();
 
